@@ -1,34 +1,36 @@
 <!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aracımla İlgili Bana Ulaşın</title>
-  <style>
-    :root{font-family:Arial,Helvetica,sans-serif;color:#111827;background:#f5f7fb}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
-    .card{width:min(100%,460px);background:#fff;border-radius:24px;padding:32px;box-shadow:0 12px 40px rgba(0,0,0,.10);text-align:center}
-    h1{font-size:28px;line-height:1.2;margin:0 0 12px}
-    p{color:#6b7280;line-height:1.6;margin:0 0 24px}
-    .actions{display:grid;gap:12px}
-    a{display:block;text-decoration:none;padding:15px 18px;border-radius:14px;font-weight:700;font-size:17px}
-    .call{background:#111827;color:#fff}
-    .sms{background:#eef2ff;color:#3730a3}
-    .whatsapp{background:#ecfdf5;color:#047857}
-    .note{font-size:13px;margin-top:22px;color:#9ca3af}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fiat Egea • Araç İletişim</title>
+<style>
+:root{--gold:#e7ad24;--gold2:#ffc83d;--bg:#050505;--panel:#0d0d0d;--muted:#a9a9a9;--line:#2b2412}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#18130a 0,#050505 45%,#000 100%);color:#fff;font-family:Arial,Helvetica,sans-serif;min-height:100vh;padding:18px}
+.wrap{width:min(100%,520px);margin:auto}.brand{border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#111,#070707);box-shadow:0 20px 70px #000;padding:22px 18px 18px}
+h1{text-align:center;font-size:29px;line-height:1.08;margin:0 0 4px;font-weight:800}.sub{text-align:center;color:#d7d7d7;font-size:17px;margin:0 0 16px}.gold{color:var(--gold)}
+.carbox{border:1px solid var(--line);border-radius:22px;padding:10px 12px;background:linear-gradient(180deg,#111,#080808);overflow:hidden}.carstage{height:190px;display:grid;place-items:center;perspective:900px;cursor:pointer}.car{width:92%;max-width:420px;transition:transform .75s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}.car.flip{transform:rotateY(180deg)}
+.car svg{width:100%;height:auto;display:block;filter:drop-shadow(0 16px 10px #000)}.hint{text-align:center;color:#8f8f8f;font-size:12px;margin-top:2px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.info div{border:1px solid #292929;border-radius:14px;padding:12px;background:#0b0b0b}.label{display:block;color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}.value{font-weight:700;font-size:16px}
+.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.actions a{color:#fff;text-decoration:none;text-align:center;border:1px solid #5b4610;border-radius:14px;padding:12px 6px;background:linear-gradient(180deg,#17130a,#0c0c0c);font-weight:800}.icon{display:block;font-size:24px;color:var(--gold);margin-bottom:5px}.small{font-size:12px;color:#bbb;font-weight:500;display:block;margin-top:4px}
+.section{margin-top:16px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.08em}.msg{display:block;text-decoration:none;color:#eee;border:1px solid #252525;background:#0d0d0d;border-radius:13px;padding:13px 14px;margin-top:8px;font-size:14px}.msg b{color:var(--gold);margin-right:8px}.security{border:1px solid #3a2b08;border-radius:16px;padding:14px;margin-top:14px;text-align:center;color:#ddd}.security strong{display:block;color:var(--gold);font-size:18px;margin-bottom:4px}.security span{font-size:13px;color:#aaa}
+footer{text-align:center;color:#666;font-size:11px;padding:14px}
+</style>
 </head>
-<body>
-  <main class="card">
-    <h1>ARACIMLA İLGİLİ BANA ULAŞIN</h1>
-    <p>Aracımla ilgili benimle iletişime geçmek için aşağıdaki seçeneklerden birini kullanabilirsiniz.</p>
-    <div class="actions">
-      <a class="call" href="tel:NUMARA_BURAYA">Telefonla Ara</a>
-      <a class="sms" href="sms:NUMARA_BURAYA">SMS Gönder</a>
-      <a class="whatsapp" href="https://wa.me/NUMARA_BURAYA?text=Arac%C4%B1n%C4%B1zla%20ilgili%20size%20ula%C5%9Fmak%20istiyorum.">WhatsApp'tan Yaz</a>
-    </div>
-    <div class="note">Bu sayfa QR kod ile açılmak üzere hazırlanmıştır.</div>
-  </main>
-</body>
-</html>
+<body><main class="wrap"><section class="brand">
+<h1>Fiat Egea</h1><div class="sub">1.6 Multijet Urban Plus</div>
+<div class="carbox"><div class="carstage" id="stage" aria-label="Aracı çevirmek için dokunun"><div class="car" id="car">
+<svg viewBox="0 0 700 260" role="img" aria-label="Beyaz Fiat Egea, plaka 34 BZK 298">
+<defs><linearGradient id="body" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#ddd"/><stop offset="1" stop-color="#9d9d9d"/></linearGradient></defs>
+<ellipse cx="350" cy="222" rx="270" ry="18" fill="#000" opacity=".65"/><path d="M105 180c15-40 63-60 119-70l60-53h145l75 54c55 7 92 31 101 69v27H105z" fill="url(#body)" stroke="#777" stroke-width="4"/><path d="M290 64h136l65 51H237z" fill="#151515" stroke="#777" stroke-width="3"/><path d="M307 70l-49 43h84V70zM354 70v43h120l-56-43z" fill="#0b1116"/><circle cx="190" cy="202" r="35" fill="#111"/><circle cx="190" cy="202" r="19" fill="#bbb"/><circle cx="520" cy="202" r="35" fill="#111"/><circle cx="520" cy="202" r="19" fill="#bbb"/><path d="M114 155h50l-10 27h-48z" fill="#f5f5f5" stroke="#222" stroke-width="3"/><path d="M535 155h78l8 27h-82z" fill="#f5f5f5" stroke="#222" stroke-width="3"/><rect x="300" y="166" width="105" height="31" rx="4" fill="#fff" stroke="#222" stroke-width="2"/><text x="352" y="188" text-anchor="middle" font-size="22" font-weight="700" fill="#111">34 BZK 298</text><circle cx="350" cy="121" r="13" fill="#c89b22"/><text x="350" y="126" text-anchor="middle" font-size="12" fill="#111" font-weight="700">F</text></svg>
+</div></div><div class="hint">Aracı görmek için dokunun • ön / arka görünüm</div></div>
+<div class="info"><div><span class="label">Renk</span><span class="value">Beyaz</span></div><div><span class="label">Plaka</span><span class="value">34 BZK 298</span></div></div>
+<div class="actions"><a href="tel:+905424534014"><span class="icon">☎</span>ARA<span class="small">0542 453 40 14</span></a><a href="sms:+905424534014"><span class="icon">▣</span>SMS<span class="small">0542 453 40 14</span></a><a href="https://wa.me/905424534014?text=Arac%C4%B1n%C4%B1zla%20ilgili%20size%20ula%C5%9Fmak%20istiyorum." target="_blank" rel="noopener"><span class="icon">◉</span>WHATSAPP<span class="small">0542 453 40 14</span></a></div>
+<div class="section">HAZIR MESAJLAR</div>
+<a class="msg" href="sms:+905424534014?body=Arac%C4%B1n%C4%B1z%C4%B1n%20%C3%B6n%C3%BCnde%2Farkas%C4%B1nda%20kald%C4%B1m."><b>🚗</b>Aracınızın önünde/arkasında kaldım.</a>
+<a class="msg" href="sms:+905424534014?body=Arac%C4%B1n%C4%B1zla%20ilgili%20size%20ula%C5%9Fmam%20gerekiyor."><b>▣</b>Aracınızla ilgili size ulaşmam gerekiyor.</a>
+<a class="msg" href="sms:+905424534014?body=Arac%C4%B1n%C4%B1z%20a%C3%A7%C4%B1k%20kalm%C4%B1%C5%9F."><b>🔒</b>Aracınız açık kalmış.</a>
+<div class="security"><strong>🛡 HIZLI • PRATİK • GÜVENLİ</strong><span>Tek dokunuşla iletişim kurun, zaman kazanın.</span></div>
+</section><footer>Bu sayfa QR kod ile açılmak üzere hazırlanmıştır.</footer></main>
+<script>const car=document.getElementById('car');document.getElementById('stage').addEventListener('click',()=>car.classList.toggle('flip'));</script>
+</body></html>
